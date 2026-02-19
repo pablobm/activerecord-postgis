@@ -1,3 +1,15 @@
+This is a fork of https://github.com/seuros/activerecord-postgis. The only change is that
+the gem has been marked as compatible with Ruby 3.2 (in addition to the original compatibility).
+
+See conversation at https://github.com/seuros/activerecord-postgis/issues/13#issuecomment-3853942513
+for detail on the issue.
+
+This is intended for use with https://github.com/openstreetmap/openstreetmap-website, which
+should not have any of the incompatibilities that would cause problems with Ruby 3.2. Also,
+Ruby 3.2 is soon to enter End Of Life. When this happens, plus a new Ubuntu is released
+with a more modern version of Ruby, we can change our application's minimum to Ruby 3.3 and stop
+the use of this fork.
+
 # ActiveRecord::PostGIS
 
 **The next-generation PostGIS adapter for Rails** - clean, modern, and built for the future.
@@ -9,7 +21,7 @@ This is the **next-generation PostGIS adapter** that brings PostGIS support to R
 - **Use standard `postgres://` URLs** - No custom adapter names, no special configuration
 - **No monkey patching** - Clean extensions using Rails 8.1 patterns
 - **No obscure hacks** - Transparent, well-documented implementation
-- **Latest APIs** - Built for Rails 8.1+ and Ruby 3.3+
+- **Latest APIs** - Built for Rails 8.1+ and Ruby 3.2+
 - **Zero configuration** - Just add the gem and it works
 
 Unlike legacy PostGIS adapters that require custom database URLs, special configurations, and complex setup, this gem **extends the existing PostgreSQL adapter** seamlessly. Your database configuration stays clean and standard.
